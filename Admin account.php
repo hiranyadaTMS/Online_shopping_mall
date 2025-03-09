@@ -1,4 +1,4 @@
-<!--Senudi nemei mamai haduwe-->
+<!--Senudi-->
 
 <?php
 
