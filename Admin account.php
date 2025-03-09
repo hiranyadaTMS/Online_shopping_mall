@@ -1,4 +1,4 @@
-<!--Senudi-->
+<!--Senudi nemei mamai haduwe-->
 <?php
 
 require 'config.php';
