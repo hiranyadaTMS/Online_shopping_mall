@@ -1,0 +1,77 @@
+/*Senudi*/
+.feed
+{
+    text-align: center;
+    padding: 40px;
+    background-color: #f7f7f7;
+}
+
+.feed h1
+{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #333;
+}
+/*table*/
+
+table.view
+{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 18px;
+    background-color: #fff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+table.view th, table.view td
+{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 4px solid #332e2e;
+}
+table.view th
+{
+    background-color: #00ff3c;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+table.view td
+{
+    color: #555;
+}
+table.view tr:nth-child(even)
+{
+    background-color: #f9f9f9;
+}
+/*button*/
+.btn1
+{
+    background-color: #2071b9;
+    color: white;
+}
+.btn1:hover
+{
+    background-color: #111989;
+}
+.btn2
+{
+    background-color: #dc3545;
+    color: white;
+}
+.btn2:hover
+{
+    background-color: #8a0b13;
+}
+.btn1 a, .btn2 a
+{
+    text-decoration: none;
+    color: white;
+}
+.btn1 a:hover, .btn2 a:hover
+{
+    color: white;
+}

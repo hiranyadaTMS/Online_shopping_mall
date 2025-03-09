@@ -1,0 +1,77 @@
+/*Imasha*/
+.entertain
+{
+    height: auto;
+    padding: 20px;
+    background-color: linear-gradient(to bottom right, #ffcccb, #ffeb3b);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}   
+h1
+{
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+.table
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th, .table td
+{
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th
+{
+    background-color: #6c757d;
+    color: white;
+    font-weight: bold;
+}
+
+.table tr:hover
+{
+    background-color: #f1f1f1;
+}
+.btn1, .btn2
+{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.btn1
+{
+    background-color: #28a745;
+}
+
+.btn2
+{
+    background-color: #dc3545;
+}
+
+.btn1:hover
+{
+    background-color: #218838;
+}
+
+.btn2:hover
+{
+    background-color: #c82333;
+}
+
+.btn1 a, .btn2 a
+{
+    text-decoration: none;
+    color: white;
+} 

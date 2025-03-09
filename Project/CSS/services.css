@@ -1,0 +1,86 @@
+/*Oshadi*/
+/* Carousel Section */
+.scroll {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    height: 500px; /* Adjust as per image size */
+}
+
+.scrolling {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.scrollimage{
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+.scrollimage img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Carousel Controls */
+.scrollbtn {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+}
+
+.scrollbtn button {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 2rem;
+}
+
+/* Services Section */
+.services-container {
+    display: flex;
+    flex-direction: row; 
+    gap: 15px; 
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+}
+
+.service-box {
+    border: 1px solid black;
+    padding-left: 20px;
+    border-radius: 10px;
+    background-color:#f0f4f8;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 30%; 
+}
+
+.service-box img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.service-box ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.service-box ul li {
+    margin: 5px 0;
+}
+
+.service-box h2 {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 800px) {
+    .service-box {
+        width: 100%; /* Full width on smaller screens */
+    }
+}

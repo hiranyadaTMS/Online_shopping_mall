@@ -1,0 +1,126 @@
+/*Oshadi*/
+/* Container for Vendor Registration Form */
+.container {
+    background-color: #e8e8e8;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 500px;
+    margin: 50px auto; /* Center the container */
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333; /* Darker color for better contrast */
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px; /* Increase padding for a better feel */
+    margin-bottom: 15px;
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Larger font size for inputs */
+}
+
+/* Textarea */
+textarea {
+    height: 100px;
+    resize: vertical; /* Allow vertical resizing */
+}
+
+/* Button Styles */
+.btn-primary {
+    width: 100%;
+    padding: 10px;
+    background-color: #007BFF; /* Bootstrap primary color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+.btn-primary:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+/* Feedback Messages */
+#successMessage {
+    margin-top: 20px;
+    text-align: center;
+    color: #28a745; /* Green color for success messages */
+    font-weight: bold;
+}
+
+/* Vendor Bio Section */
+.vendor-bio {
+    text-align: center; /* Center the text */
+    background-color: white; /* White background for the bio section */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+    margin-bottom: 30px; /* Space below the bio */
+}
+
+.profile-pic {
+    width: 50px; /* Set a fixed width for profile picture */
+    height: 50px; /* Set a fixed height */
+    border-radius: 2; /* Circular image */ /* Cover image properly */
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Merge borders */
+    margin-bottom: 30px; /* Space below the table */
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd; /* Light border for rows */
+}
+
+th {
+    background-color: #007BFF; /* Header background */
+    color: white; /* White text for headers */
+}
+
+.offer {
+    margin-top: 30px; /* Space above the offer section */
+}
+.offerbtn
+{
+    display: block;
+    background-color: balck;
+}
+.offerbtn a
+{
+    color: white;
+    text-decoration: none;
+}
+
+
+
+.vendor-bio, .account-management {
+     padding: 15px; /* Less padding on smaller screens */
+}
+
+ h2 {
+    font-size: 1.5em; /* Slightly smaller headings */
+}

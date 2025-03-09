@@ -1,0 +1,114 @@
+/*Oshadi*/
+/* Offers Section */
+.offers {
+    padding: 20px;
+    background-color: #fff;
+}
+
+.offer-item {
+    background-color: #f1f1f1;
+    border: 1px solid #000;
+    border-radius: 10px;
+    width: 45%;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.offer-details {
+    padding: 30px;
+    width: 50%;
+}
+
+.right-panel {
+    padding: 10px;
+    width: 50%;
+    margin: 30px;
+}
+
+.offer-item h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.offer-details p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.offer-item button {
+    padding: 10px 20px;
+    background-color: #000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.offer-item button:hover {
+    background-color: #333;
+}
+
+/* Offer images */
+.offer-image img {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* About Us */
+.aboutus {
+    padding: 20px;
+}
+
+.aboutus ul {
+    padding: 40px;
+}
+
+.aboutus h2 {
+    text-align: center;
+    color: #000;
+}
+
+.aboutimage {
+    display: flex;
+    justify-content: space-around;
+}
+
+.aboutimage img {
+    width: 400px;
+    height: 400px;
+}
+
+/* Services */
+.services {
+    padding-left: 40px;
+}
+
+.services h2 {
+    text-align: center;
+    color: #000;
+}
+
+.service1 {
+    display: flex;
+    padding-left: 40px;
+}
+
+.service1 img {
+    width: 300px;
+    height: 300px;
+    margin-right: 30px;
+}
+
+.service1 p {
+    text-align: justify;
+    width: 500px;
+    color: #000;
+}

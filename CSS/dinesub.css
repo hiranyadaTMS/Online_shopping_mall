@@ -1,0 +1,40 @@
+/*Tharuka*/
+.dine
+{
+	text-align: center;
+	margin: 20px;
+}
+
+.dsearchbar input{
+	width:60%;
+	padding:10px;
+	margin:20px 0;
+}
+
+.shops
+{
+	display: Grid;
+	grid-template-columns: repeat(3,1fr);
+	gap: 20px;
+	margin: 20px 0;
+}
+
+.foodshop
+{
+	border: 1px solid #ccc;
+	padding: 20px;
+	text-align: center;
+	color: #ccc;
+}
+
+.foodshop img
+{
+	width: 400px;
+	height: 200px;
+	margin: 10px 0;
+}
+
+.foodshop h2
+{
+	margin-top: 10px;
+}

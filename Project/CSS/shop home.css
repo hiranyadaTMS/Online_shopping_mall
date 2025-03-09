@@ -1,0 +1,65 @@
+/*Senudi*/
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+
+
+.shop-type {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 5px;
+    align-items: center;
+}
+
+.shop-type h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.shop-type p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    max-width: 70%;
+}
+.shop-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 1000px;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+
+.image-placeholder {
+    width: 200px;
+    height: 200px;
+    background-color: #2b0808;
+    border-radius: 15px;
+    display: flex;
+    
+}
+
+.learn-more-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.learn-more-btn a{
+    text-decoration: none;
+    color: white;
+}
+
+.learn-more-btn:hover {
+    background-color: #0056b3;
+}

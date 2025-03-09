@@ -1,0 +1,133 @@
+/*Senudi*/
+/* Container for the overall layout */
+.container {
+   padding: 20px;
+   max-width: 1200px;
+   margin: 0 auto;
+}
+
+/*Header styles*/
+h2
+{
+    text-align: center;
+    font-size: 2.5em;
+    color: #ff5733;
+    text-shadow: 1px 1px 5px rgba(255, 255, 255, 0.5);
+    margin-bottom: 20px;
+}
+
+/* Admin Account Section */
+.admin-account {
+    background-color: #ffffff;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.admin-details {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.admin-details img
+{
+    width: 100px;
+    height: 100px;
+}
+
+.admin-icon {
+    width: 100px;
+    border-radius: 50%;
+    
+}
+
+.admin-info {
+    margin-left: 20px;
+}
+
+.admin-info p {
+    margin: 5px 0;
+    font-size: 16px; /* Increased font size */
+    color: #555; /* Slightly darker gray for better readability */
+}
+
+.admin-account h2 {
+    margin-bottom: 10px;
+    font-size: 28px; /* Larger heading */
+    color: #333;
+    font-weight: 600; /* Bold font weight */
+}
+
+/* Table Styles */
+.tbl {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tbl th, .tbl td {
+    padding: 12px; /* Increased padding for better spacing */
+    text-align: center;
+    border: 2px solid #ffcc00;
+}
+
+.tbl th{
+    background-color: #ffb84d;
+    color: #fff;
+}
+
+.tbl tbody tr:nth-child(even) {
+    background-color: #ffe6cc;
+}
+
+.tbl tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.tbl tbody tr:hover {
+    background-color: #e8f0fe; /* Light blue hover effect */
+}
+
+/* Button Styles */
+
+.btndelete {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 8px 12px; /* Increased padding */
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+.btndelete a {
+    text-decoration: none;
+    color: white;
+}
+
+.btndelete:hover {
+    background-color: #ff1a1a;
+}
+
+/* Vendor and User Section Styles */
+.vendor, .users {
+    margin-bottom: 40px; /* Increased bottom margin */
+}
+
+.vendor h2, .users h2 {
+    margin-bottom: 15px;
+    font-size: 24px; /* Increased font size */
+    color: #ff0000;
+    border-bottom: 2px solid #ff0000; /* Underline for the heading */
+    padding-bottom: 5px; /* Spacing below the heading */
+}
+
+.up {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+

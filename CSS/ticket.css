@@ -1,0 +1,93 @@
+/*Imasha*/
+/* Centering container for the form */
+.entertain {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Styling for the search input */
+.search input {
+    padding: 10px;
+    width: 300px;
+    border: 2px solid #007bff; /* Blue border */
+    border-radius: 5px; /* Rounded corners */
+    transition: border-color 0.3s; /* Smooth transition for border color */
+}
+
+.search input:focus {
+    outline: none; /* Remove default outline */
+    border-color: #0056b3; /* Darker blue on focus */
+}
+
+/* Button styling */
+.sbtn {
+    background-color: transparent;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    position: absolute;
+}
+
+.sbtn.prev {
+    left: 1px;
+}
+
+.sbtn.next {
+    right: 1px;
+}
+
+/* Form styling */
+form {
+    max-width: 600px;
+    display: block;
+    margin: 50px auto;
+    background-color: #54544f; /* Dark background */
+    padding: 30px; /* Increased padding for better spacing */
+    border: 1px solid #ddd; /* Border styling */
+    border-radius: 10px; /* More rounded corners */
+    box-shadow: 0px 20px 35px rgba(0, 0, 0, 0.5); /* Shadow for depth */
+    color: white; /* Text color */
+}
+
+/* Form label styling */
+form label {
+    text-align: left;
+    display: block;
+    margin: 10px 0 5px;
+}
+
+/* Input and select styling */
+form input,
+form select {
+    width: 100%;
+    padding: 12px; /* Increased padding */
+    margin: 5px 0;
+    border-radius: 5px; /* Rounded corners */
+    border: 1px solid #ddd; /* Light border */
+    background-color: #333; /* Dark background for inputs */
+    color: white; /* Text color */
+    transition: border-color 0.3s; /* Smooth transition */
+}
+
+form input:focus,
+form select:focus {
+    outline: none; /* Remove default outline */
+    border-color: #007bff; /* Blue border on focus */
+}
+
+/* Submit button styling */
+.sub button {
+    padding: 12px 25px; /* Increased padding */
+    background-color: #007bff; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor */
+    font-size: 1rem; /* Font size */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+/* Button hover effect */
+.sub button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}

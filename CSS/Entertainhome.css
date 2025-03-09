@@ -1,0 +1,63 @@
+/*Imasha*/
+.entertain {
+    padding: 20px;
+    text-align: center;
+}
+
+.entertain h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+
+.search input {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.entertain_items {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.item {
+    width: 45%;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.item img {
+    width: 600px;
+    height: 300px;
+    margin: 10px 0;
+}
+.item p {
+	text-align:justify;
+	padding:20px;
+}
+.item a{
+	text-decoration: none;
+	color: white;
+}
+
+.item button {
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.item button:hover {
+    background-color: #555;
+}
+

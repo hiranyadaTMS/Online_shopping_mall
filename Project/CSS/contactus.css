@@ -1,0 +1,99 @@
+/*Oshadi*/
+/* Contact Us Section */
+.contact-section {
+    background-color:whitesmoke;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section h2 {
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: space-around;  
+    align-items: center;            
+    flex-wrap: wrap;               
+}
+
+/* Style for individual info-boxes */
+.info-box {
+    text-align: center;
+    width: 30%;                     
+    margin-bottom: 20px;   
+}          
+
+/* Adjust icon size and spacing */
+.icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+/* Vendor Invitation Box Styling */
+.vendor-invitation {
+    margin-top: 30px;
+    padding: 20px;
+    background-color:#ccccb3;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.vendor-box {
+    background-color: #f1f1f1;
+    border: 1px solid #000;
+    border-radius: 10px;
+    width: 100%;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    
+}
+
+.vendor-box h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.vendor-box p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    line-height: 1.5;
+    
+}
+
+.vendor-button button{
+    background-color: #333;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.1em;
+    display: inline-block;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.vendor-button a{
+    text-decoration: none;
+    color: white;
+}
+
+.btn-register:hover{
+    background-color: #555;
+}

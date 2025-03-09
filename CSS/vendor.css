@@ -1,0 +1,114 @@
+/*Oshadi*/
+/*vendor bio*/
+/* General table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+    background-color: #f9f9f9;
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 14px;
+}
+
+td {
+    background-color: #fff;
+    color: #333;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+/* Vendor bio styling */
+.vendor-bio {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.vendor-bio img {
+    width: 100px;
+    height: 100px;
+}
+
+.vendor-bio h2, .vendor-bio h3, .vendor-bio p {
+    margin: 10px 0;
+}
+
+/* Add Offer form styling */
+.offer form {
+    background-color: #f8f8f8;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.offer form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.offer form input, .offer form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.offer form button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.offer form button:hover {
+    background-color: #218838;
+}
+
+/* Offer section title styling */
+.offer h2 {
+    color: #007bff;
+    margin-bottom: 15px;
+}
+.profile-pic {
+    width: 80px; /* Adjust to your desired width */
+    height: 80px; /* Adjust to your desired height */
+    object-fit: cover; /* Maintains aspect ratio */
+}
+.editbutton
+{
+    background-color: #28a745;
+    display: block;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+a
+{
+    color: white;
+    text-decoration: none;
+}
