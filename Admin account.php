@@ -1,4 +1,4 @@
-<!--Senudi-->
+<!--Senudi hy-->
 <?php
 
 require 'config.php';
