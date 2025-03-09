@@ -1,4 +1,4 @@
-<!--Oshadi nemei mamai haduwe-->
+<!--Oshadi-->
 <?php
 include './header.php'
 ?>
