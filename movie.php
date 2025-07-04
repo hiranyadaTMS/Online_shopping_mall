@@ -1,4 +1,4 @@
-<!--Imasha-->
+<!--Imasha Dulshini-->
 <link rel="stylesheet" href="CSS/movie.css">
 <?php
 include './header.php';
